@@ -1,5 +1,23 @@
 # AI-Powered Financial Content & Workflow Automation Suite
 
+---
+
+## Table of Contents
+- [Overview](#overview)
+- [Objectives](#objectives)
+- [Projects & Deliverables](#projects--deliverables)
+  - [1. Financial Data Extraction & Analysis Application](#1-financial-data-extraction--analysis-application)
+  - [2. AI-Powered Editorial Assistant for Google Docs](#2-ai-powered-editorial-assistant-for-google-docs)
+  - [3. Broker Report Article Generation Tool](#3-broker-report-article-generation-tool)
+  - [4. Automated Daily Financial Market Summary](#4-automated-daily-financial-market-summary)
+  - [5. Corporate Filings Alert System](#5-corporate-filings-alert-system)
+- [Technology Stack (Suggested)](#technology-stack-suggested)
+- [Installation & Setup](#installation--setup)
+- [License](#license)
+- [Contact](#contact)
+
+---
+
 ## Overview
 This project is a collection of AI-driven tools designed to automate and enhance
 financial content creation, editorial processes, and market data analysis.  
